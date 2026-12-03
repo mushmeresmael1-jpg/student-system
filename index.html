@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Student Information System</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="container">
+  <header><h1>Student Information System</h1><p>HTML Version · Browser-based CRUD</p></header>
+  <section class="panel">
+    <h2 id="formTitle">Add New Record</h2>
+    <form id="recordForm"></form>
+    <p id="message" role="status"></p>
+  </section>
+  <section class="panel">
+    <h2>Records</h2>
+    <div class="table-wrap"><table><thead id="tableHead"></thead><tbody id="tableBody"></tbody></table></div>
+  </section>
+</main>
+<dialog id="detailsDialog"><h2>Record Details</h2><div id="details"></div><form method="dialog"><button>Close</button></form></dialog>
+<script>window.CASE_CONFIG = {"title": "Student Information System", "table": "students", "fields": [{"name": "student_number", "label": "Student Number", "type": "text", "extra": 30}, {"name": "full_name", "label": "Full Name", "type": "text", "extra": 100}, {"name": "email", "label": "Email", "type": "email", "extra": 100}, {"name": "course", "label": "Course", "type": "text", "extra": 100}, {"name": "year_level", "label": "Year Level", "type": "select", "extra": ["1", "2", "3", "4"]}], "wholeNums": [], "case": "student-system"};</script>
+<script src="app.js"></script>
+</body>
+</html>
